@@ -14,5 +14,11 @@
 ## Cleaning Data
 
 - regex & `stringr`
-- `dplyr` & `tibble`
+- `lubridate`
+- `tibble`
+- `magrittr`
+- `dplyr`
+- databases (this is actually "getting data" but it makes more sense to teach with `dplyr`)
 - `tidyr`
+- `tidytext`
+
